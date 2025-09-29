@@ -1,0 +1,62 @@
+CRITICAL - 2025-09-27 18:57:00 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "Hello World!.php"
+[Method: GET, Route: staff]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\StaffController.php(11): view()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-27 18:57:30 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "staff.php"
+[Method: GET, Route: staff]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\StaffController.php(11): view()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-27 18:57:40 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "staff/.php"
+[Method: GET, Route: staff]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\StaffController.php(11): view()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-27 18:58:25 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "staff.index"
+[Method: GET, Route: staff]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile()
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 3 APPPATH\Controllers\StaffController.php(11): view()
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-27 19:57:26 --> Error: Class "App\Models\Staff" not found
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')

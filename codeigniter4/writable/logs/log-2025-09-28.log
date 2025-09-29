@@ -1,0 +1,508 @@
+CRITICAL - 2025-09-28 06:30:18 --> Error: Class "App\Models\Staff" not found
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 12.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+ERROR - 2025-09-28 06:32:23 --> Error connecting to the database: mysqli_sql_exception: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: No connection could be made because the target machine actively refused it in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-09-28 06:32:23 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: No connection could be made because the target machine actively refused it
+[Method: GET, Route: staff]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+ERROR - 2025-09-28 06:32:42 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-09-28 06:32:42 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: staff]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+ERROR - 2025-09-28 06:32:53 --> Error connecting to the database: mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:201
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php(201): mysqli->real_connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#14 {main}
+
+Next CodeIgniter\Database\Exceptions\DatabaseException: Access denied for user '****'@'localhost' (using password: YES) in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:246
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(419): CodeIgniter\Database\MySQLi\Connection->connect()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#13 {main}
+CRITICAL - 2025-09-28 06:32:53 --> CodeIgniter\Database\Exceptions\DatabaseException: Unable to connect to the database.
+Main connection [MySQLi]: Access denied for user '****'@'localhost' (using password: YES)
+[Method: GET, Route: staff]
+in SYSTEMPATH\Database\BaseConnection.php on line 465.
+ 1 SYSTEMPATH\Database\BaseConnection.php(614): CodeIgniter\Database\BaseConnection->initialize()
+ 2 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 3 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 4 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 5 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+ERROR - 2025-09-28 06:33:11 --> mysqli_sql_exception: Table 'cogniter_db.staff' doesn't exist in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php(327): mysqli->query()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#14 {main}
+CRITICAL - 2025-09-28 06:33:11 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'cogniter_db.staff' doesn't exist
+[Method: GET, Route: staff]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 4 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 06:33:11 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'cogniter_db.staff' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 6 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 06:33:11 --> [Caused by] mysqli_sql_exception: Table 'cogniter_db.staff' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 7 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+ERROR - 2025-09-28 06:34:57 --> mysqli_sql_exception: Table 'cogniter_db.user' doesn't exist in C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php:327
+Stack trace:
+#0 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\MySQLi\Connection.php(327): mysqli->query()
+#1 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+#2 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+#3 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+#4 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+#5 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+#6 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\app\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+#7 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(933): App\Controllers\StaffController->index()
+#8 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+#9 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+#10 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(363): CodeIgniter\CodeIgniter->run()
+#11 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+#12 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\public\index.php(59): CodeIgniter\Boot::bootWeb()
+#13 C:\xampp\htdocs\apps\codeigniter4\codeigniter4\system\rewrite.php(44): require_once('...')
+#14 {main}
+CRITICAL - 2025-09-28 06:34:57 --> CodeIgniter\Database\Exceptions\DatabaseException: Table 'cogniter_db.user' doesn't exist
+[Method: GET, Route: staff]
+in SYSTEMPATH\Database\BaseConnection.php on line 684.
+ 1 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 2 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 3 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 4 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 5 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 6 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 7 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 8 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 9 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+10 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+11 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 06:34:57 --> [Caused by] CodeIgniter\Database\Exceptions\DatabaseException: Table 'cogniter_db.user' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 332.
+ 1 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+ 2 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 3 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 4 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 5 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 6 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 7 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 8 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 9 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+10 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+11 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+12 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+13 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 06:34:57 --> [Caused by] mysqli_sql_exception: Table 'cogniter_db.user' doesn't exist
+in SYSTEMPATH\Database\MySQLi\Connection.php on line 327.
+ 1 SYSTEMPATH\Database\MySQLi\Connection.php(327): mysqli->query()
+ 2 SYSTEMPATH\Database\BaseConnection.php(729): CodeIgniter\Database\MySQLi\Connection->execute()
+ 3 SYSTEMPATH\Database\BaseConnection.php(646): CodeIgniter\Database\BaseConnection->simpleQuery()
+ 4 SYSTEMPATH\Database\BaseBuilder.php(1649): CodeIgniter\Database\BaseConnection->query()
+ 5 SYSTEMPATH\Model.php(286): CodeIgniter\Database\BaseBuilder->get()
+ 6 SYSTEMPATH\BaseModel.php(677): CodeIgniter\Model->doFindAll()
+ 7 APPPATH\Controllers\StaffController.php(13): CodeIgniter\BaseModel->findAll()
+ 8 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->index()
+ 9 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+10 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+11 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+12 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+13 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+14 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 14:02:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 14:02:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 14:02:26 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 14:03:43 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 14:03:54 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 14:03:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 16:08:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 18:34:19 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 18:34:20 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: add-staff]
+in APPPATH\Controllers\StaffController.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 18:34:45 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 18:34:46 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+CRITICAL - 2025-09-28 18:35:01 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 41.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 18:35:21 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:35:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:35:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:58:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:58:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:58:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:58:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:59:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 18:59:02 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 19:10:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 19:10:12 --> ErrorException: Trying to access array offset on null
+[Method: GET, Route: staff/edit/1]
+in APPPATH\Views\staff\edit.php on line 23.
+ 1 APPPATH\Views\staff\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\app\\Views\\staff\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\StaffController.php(42): view()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 19:13:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 19:13:10 --> ErrorException: Trying to access array offset on null
+[Method: GET, Route: staff/edit/1]
+in APPPATH\Views\staff\edit.php on line 23.
+ 1 APPPATH\Views\staff\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\app\\Views\\staff\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\StaffController.php(42): view()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 19:31:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 19:31:27 --> ErrorException: Undefined variable $row
+[Method: GET, Route: staff/edit/1]
+in APPPATH\Views\staff\edit.php on line 23.
+ 1 APPPATH\Views\staff\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\app\\Views\\staff\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\StaffController.php(42): view()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 19:36:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 19:36:42 --> ErrorException: Trying to access array offset on null
+[Method: GET, Route: staff/edit/1]
+in APPPATH\Views\staff\edit.php on line 23.
+ 1 APPPATH\Views\staff\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\app\\Views\\staff\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\StaffController.php(42): view()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 19:37:30 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 19:37:30 --> ErrorException: Undefined variable $row
+[Method: GET, Route: staff/edit/1]
+in APPPATH\Views\staff\edit.php on line 23.
+ 1 APPPATH\Views\staff\edit.php(23): CodeIgniter\Debug\Exceptions->errorHandler()
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\app\\Views\\staff\\edit.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render()
+ 5 APPPATH\Controllers\StaffController.php(42): view()
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->edit()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 19:38:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 19:39:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 19:39:09 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 20:03:40 --> ParseError: syntax error, unexpected token "}", expecting ";"
+[Method: GET, Route: staff/edit/3]
+in APPPATH\Controllers\StaffController.php on line 56.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 20:03:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:04:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:04:03 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:22:46 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 20:22:55 --> Error: Undefined constant "App\Controllers\base_url"
+[Method: GET, Route: staff/delete/2]
+in APPPATH\Controllers\StaffController.php on line 63.
+ 1 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\StaffController->delete()
+ 2 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController()
+ 3 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 4 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 5 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 6 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+ 7 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 20:24:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:24:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-09-28 20:24:53 --> ParseError: syntax error, unexpected identifier "name", expecting ")"
+[Method: GET, Route: staff]
+in APPPATH\Controllers\StaffController.php on line 63.
+ 1 SYSTEMPATH\Autoloader\Autoloader.php(295): CodeIgniter\Autoloader\Autoloader->includeFile()
+ 2 SYSTEMPATH\Autoloader\Autoloader.php(271): CodeIgniter\Autoloader\Autoloader->loadInNamespace()
+ 3 [internal function]: CodeIgniter\Autoloader\Autoloader->loadClass()
+ 4 SYSTEMPATH\CodeIgniter.php(885): class_exists()
+ 5 SYSTEMPATH\CodeIgniter.php(494): CodeIgniter\CodeIgniter->startController()
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest()
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter()
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb()
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\apps\\codeigniter4\\codeigniter4\\public\\index.php')
+DEBUG - 2025-09-28 20:25:44 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:25:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:31 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:39 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:42 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:52 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:26:56 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:27:05 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:27:07 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:27:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-09-28 20:27:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
